@@ -1,0 +1,14 @@
+{
+  "extraKnownMarketplaces": {
+    "sarthi": {
+      "source": {
+        "source": "github",
+        "repo": "bgandhi1709/sarthi"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "sarthi@sarthi": true,
+    "sarthi-dotnet@sarthi": true
+  }
+}

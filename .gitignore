@@ -1,0 +1,15 @@
+bin/
+obj/
+node_modules/
+dist/
+*.user
+.vs/
+.vscode/
+.idea/
+.env
+.env.*
+appsettings.*.local.json
+*.PublishSettings
+*.pubxml
+.scratch/
+.claude/settings.local.json
