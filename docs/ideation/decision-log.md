@@ -52,7 +52,7 @@ Diagram and details: `docs/architecture/overview.md`.
 A plain web app that works in every phone browser. Blazor was rejected for its slow first load on cheap phones; Expo for web was rejected because no installable app is planned yet.
 
 ### D14. PostgreSQL B1ms through EF Core
-See [ADR 0002](../adr/0002-postgresql-with-ef-core.md). On subscription `lantern-subs` (Azure free account), Central India. Free for 12 months; decide before 2027-12 whether to pay about $13-17 a month or move.
+See [ADR 0002](../adr/0002-postgresql-with-ef-core.md). On the Azure free account, Central India. Free for 12 months; decide before 2027-12 whether to pay about $13-17 a month or move.
 
 ### D15. App Service Free (F1), stay free
 The developer wants hosting free and DevOps minimal. We accept that the app sleeps after about 20 idle minutes and the first request then takes 10-20 seconds; screens show a loading state. Upgrading to B1 is one Bicep value. Container Apps and Functions were rejected as more DevOps to learn.
